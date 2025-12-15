@@ -1,0 +1,10 @@
+C:\Users\123\Desktop\MO-32-1_Polezhaeva_Rin\obj\Debug\MO-32-1_Polezhaeva_Rin.csproj.AssemblyReference.cache
+C:\Users\123\Desktop\MO-32-1_Polezhaeva_Rin\obj\Debug\MO_32_1_Polezhaeva_Rin.Form1.resources
+C:\Users\123\Desktop\MO-32-1_Polezhaeva_Rin\obj\Debug\MO_32_1_Polezhaeva_Rin.Properties.Resources.resources
+C:\Users\123\Desktop\MO-32-1_Polezhaeva_Rin\obj\Debug\MO-32-1_Polezhaeva_Rin.csproj.GenerateResource.cache
+C:\Users\123\Desktop\MO-32-1_Polezhaeva_Rin\obj\Debug\MO-32-1_Polezhaeva_Rin.csproj.CoreCompileInputs.cache
+C:\Users\123\Desktop\MO-32-1_Polezhaeva_Rin\bin\Debug\MO-32-1_Polezhaeva_Rin.exe.config
+C:\Users\123\Desktop\MO-32-1_Polezhaeva_Rin\bin\Debug\MO-32-1_Polezhaeva_Rin.exe
+C:\Users\123\Desktop\MO-32-1_Polezhaeva_Rin\bin\Debug\MO-32-1_Polezhaeva_Rin.pdb
+C:\Users\123\Desktop\MO-32-1_Polezhaeva_Rin\obj\Debug\MO-32-1_Polezhaeva_Rin.exe
+C:\Users\123\Desktop\MO-32-1_Polezhaeva_Rin\obj\Debug\MO-32-1_Polezhaeva_Rin.pdb
